@@ -18,6 +18,7 @@ mediationTestSuite = "3.0.0"
 roomCompiler = "2.5.0"
 roomRuntime = "2.8.3"
 uiDesktop = "1.7.0"
+jetbrainsKotlinJvm = "2.0.21"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -46,4 +47,6 @@ androidx-ui-desktop = { group = "androidx.compose.ui", name = "ui-desktop", vers
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
 kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+jetbrains-kotlin-jvm = { id = "org.jetbrains.kotlin.jvm", version.ref = "jetbrainsKotlinJvm" }
+android-library = { id = "com.android.library", version.ref = "agp" }
 

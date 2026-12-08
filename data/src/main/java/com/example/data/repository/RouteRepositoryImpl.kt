@@ -1,7 +1,7 @@
-package com.example.routelist.data.repository
+package com.example.data.repository
 
-import com.example.routelist.data.database.RouteInfoDao
-import com.example.routelist.data.mapper.RouteMapper
+import com.example.data.database.RouteInfoDao
+import com.example.data.mapper.RouteMapper
 import com.example.routelist.domain.RouteListInfo
 import com.example.routelist.domain.RouteRepository
 import kotlinx.coroutines.flow.Flow

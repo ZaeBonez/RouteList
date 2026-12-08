@@ -1,4 +1,4 @@
-package com.example.routelist.data.database
+package com.example.data.database
 
 import androidx.room.Entity
 import androidx.room.PrimaryKey

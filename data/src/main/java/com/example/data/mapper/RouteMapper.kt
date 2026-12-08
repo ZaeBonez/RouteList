@@ -1,6 +1,6 @@
-package com.example.routelist.data.mapper
+package com.example.data.mapper
 
-import com.example.routelist.data.database.RouteListDbModel
+import com.example.data.database.RouteListDbModel
 import com.example.routelist.domain.RouteListInfo
 import javax.inject.Inject
 

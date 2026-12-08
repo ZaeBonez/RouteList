@@ -1,9 +1,9 @@
-package com.example.routelist.di
+package com.example.data.di
 
 import android.app.Application
-import com.example.routelist.data.database.AppDatabase
-import com.example.routelist.data.database.RouteInfoDao
-import com.example.routelist.data.repository.RouteRepositoryImpl
+import com.example.data.database.AppDatabase
+import com.example.data.database.RouteInfoDao
+import com.example.data.repository.RouteRepositoryImpl
 import com.example.routelist.domain.RouteRepository
 import dagger.Binds
 import dagger.Module

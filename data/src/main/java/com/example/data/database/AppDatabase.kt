@@ -1,4 +1,4 @@
-package com.example.routelist.data.database
+package com.example.data.database
 
 import android.content.Context
 import androidx.room.Database

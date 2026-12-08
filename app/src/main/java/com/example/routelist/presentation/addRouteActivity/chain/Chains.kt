@@ -44,7 +44,7 @@ class StartStationChain(override val newChain: AddRouteChain?) : AddRouteChain.B
 class EndStationChain : AddRouteChain.Base() {
 
     override fun isInvalid(model: AddRouteChainModel): Boolean {
-        return model.endDate.isNullOrBlank()
+        return model.endStation.isNullOrBlank()
     }
 
     override fun getErrorText(): Int = R.string.end_station
